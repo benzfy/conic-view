@@ -1,0 +1,5 @@
+{
+  "name": "Conic Section Visualizer",
+  "description": "An interactive 3D educational tool demonstrating how circles, ellipses, parabolas, and hyperbolas are formed by intersecting a plane with a double cone, powered by Gemini AI for mathematical explanations.",
+  "requestFramePermissions": []
+}
